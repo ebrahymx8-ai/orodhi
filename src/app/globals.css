@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-cairo), "Cairo", "Segoe UI", Tahoma, sans-serif;
+  --color-background: #090d16;
+  --color-foreground: #f8fafc;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  direction: rtl;
+  background-color: #090d16;
+  color: #f8fafc;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: #090d16;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(249, 115, 22, 0.14), transparent 65%),
+    radial-gradient(ellipse 60% 40% at 10% 100%, rgba(14, 165, 233, 0.08), transparent 60%);
+  color: #f8fafc;
+  font-family: var(--font-cairo), "Cairo", "Segoe UI", Tahoma, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(249, 115, 22, 0.45);
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
